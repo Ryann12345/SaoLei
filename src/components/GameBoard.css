@@ -1,0 +1,13 @@
+.game-board {
+  display: inline-block;
+  padding: 6px;
+  background: linear-gradient(135deg, #c0c0c0 0%, #a0a0a0 100%);
+  border-top: 4px solid #ffffff;
+  border-left: 4px solid #ffffff;
+  border-right: 4px solid #808080;
+  border-bottom: 4px solid #808080;
+}
+
+.board-row {
+  display: flex;
+}

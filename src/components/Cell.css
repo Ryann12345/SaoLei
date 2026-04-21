@@ -1,0 +1,43 @@
+.cell {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  box-sizing: border-box;
+}
+
+.cell-hidden {
+  background: linear-gradient(135deg, #ecebeb 0%, #d5d4d4 100%);
+  border-top: 3px solid #ffffff;
+  border-left: 3px solid #ffffff;
+  border-right: 3px solid #808080;
+  border-bottom: 3px solid #808080;
+  box-shadow: inset 1px 1px 0px 0px rgba(255, 255, 255, 0.3);
+}
+
+.cell-hidden:hover {
+  background: linear-gradient(135deg, #e5e4e4 0%, #cdcccc 100%);
+}
+
+.cell-revealed {
+  background-color: #c0c0c0;
+  border: 1px solid #808080;
+}
+
+.cell-clickable:hover {
+  cursor: pointer;
+}
+
+.cell-clickable:active {
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}

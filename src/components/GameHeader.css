@@ -1,0 +1,100 @@
+.game-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  background: linear-gradient(135deg, #c0c0c0 0%, #a0a0a0 100%);
+  border-top: 4px solid #ffffff;
+  border-left: 4px solid #ffffff;
+  border-right: 4px solid #808080;
+  border-bottom: 4px solid #808080;
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #333;
+}
+
+.difficulty-label,
+.best-time {
+  font-weight: 500;
+}
+
+.header-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  padding: 4px 8px;
+  min-width: 60px;
+}
+
+.counter-value {
+  font-family: 'Courier New', monospace;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff0000;
+  text-shadow: 0 0 4px rgba(255, 0, 0, 0.5);
+  letter-spacing: 2px;
+}
+
+.restart-button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  margin: 0;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ecebeb 0%, #d5d4d4 100%);
+  border-top: 3px solid #ffffff;
+  border-left: 3px solid #ffffff;
+  border-right: 3px solid #808080;
+  border-bottom: 3px solid #808080;
+  box-shadow: inset 1px 1px 0px 0px rgba(255, 255, 255, 0.3);
+  transition: all 0.1s ease;
+}
+
+.restart-button:hover {
+  background: linear-gradient(135deg, #e5e4e4 0%, #cdcccc 100%);
+}
+
+.restart-button:active {
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
+.game-message {
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.win-message {
+  background-color: rgba(0, 200, 0, 0.2);
+  color: #008000;
+}
+
+.lose-message {
+  background-color: rgba(255, 0, 0, 0.2);
+  color: #cc0000;
+}
